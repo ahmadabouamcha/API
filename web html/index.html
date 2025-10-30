@@ -52,8 +52,9 @@
   <script>
     //const API = 'http://localhost:3000/students';
    // const API = 'https://api-6tf3.onrender.com/students';
-    const API ='https://api-1-fguw.onrender.com/students';//heda API li ana 3mltou  eri e5er chi 
+    const API ='https://api-2-ed8s.onrender.com/students';//heda API li ana 3mltou  eri e5er chi 
     const output = document.getElementById('output');
+
 
     async function getStudents() {// bas ma fik tst3mal await ela ma function ykoun abela =>async
       try {       // get hewi we7d mnak mtar te2lou aw t7adedlou enou methode hyi get by default ma 7ett by3tbrha 
@@ -165,13 +166,94 @@ why use render ??
 You’d use Render (or a similar platform) because GitHub alone can’t run your code — it just stores it.( badena 3lem tst5damou, online n7tou)
 Render is what actually runs your API on a live server, so other people (or your frontend app) can access it over the internet. 
 render.com : b5lik t7t API 3endou t3mol publishing API y3ni bt7tou online 
-bt5lik t7t backend wel static file online API backend 
+
+fi ketir atre2 la t3mol deploy la your app:
+dyman bel application fi 3endal  static file html css js  w image: github more than enough 
+fi 3endak backend app  mtl  API badak t7ton m7al teni  
 
 
 render.com:3mol register => bas t3mol register mara jay fout de8ri 3a dashboard 
 bas render ma by5od file local by5edon mn github 
 
 
+m3loumi ana bel github ana fini 7ett source code bas mafini e3mol run lal API  
+
+hala2 step jayi : badena n7tou 3a github
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git status
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git init
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git add .
+hala2 enta bas t3mol add 3am tzid file 3al git : bas node modules m7i la tzidou l2nou moujarad ma 3mlt connect render.com by3mol install kif bchouf package.json
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git commit -m "C1"
+
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git branch -M main
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git remote add origin https://github.com/ahmadabouamcha/API.git
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git push -u origin main
+
+problem:
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud>git remote add origin https://github.com/ahmadabouamcha/API.git
+error: remote origin already exists
+momkn ttl3 m3ak hydi error fik tm7i remote adimi git remote  remove origin
+A remote is just a link to a version of your repository that lives somewhere else
+
+
+
+hala2 rej3na 3a render.com badena nrbot ma3 github :
+render=> web service(web service= API )=>public git repository=> btrou7 btjib link men github a7ou bel (code)=>
+
+name:esm 
+language:NOde
+branch:main 3ade 
+region: mtl render.com 3enda serverat 3a wej ared momkn t2lak filetak bn7tlak wen ma badak american example 
+Render runs this command to build your app before each deploy: npm install(kabel deploy)
+Render runs this command to start your app with each deploy:node server.js( ba3ed deploy)
+
+hala2 enta bas t3bi klchi btkoun 3am t2lou kif badou y5li app t2ale3 3endou 
+
+yarn=> hyi mtl npm bnzal 3ena package 
+
+tyb ma enta ma fik t5li y2la3 2 servers 3a nafes port (chfnha 3an local)
+kif badi ala3 example mtl hon 3000 blki 7ada kmn port elou 3000  ana kmn ma 3endi heda server teni 
+enta bt8yar link API y3ni mn HTML li 3endak => mn wen link wa2et t3mol deploy deman render by3ti link bt7tou enta m7al local 
+
+https://api-2-ed8s.onrender.com/ =badal= http://localhost:3000/students( hewi smart render bchkal by2dor myaz)
+
+3tytou m3loumet by3ti link (render.com  )sar online
+
+bt7et https://api-2-ed8s.onrender.com/students : ejbari la t3mol get badak t7dd endpoint 
+iza badak tzid data => deymn test zid we chil bel postman la tl3ab bel w tzid mn page 
+
+hala2 render s7ab kl code mn github 
+
+
+hla2 3mol  run lla html chouf bdoun ma t3mol run la seerver.js aw aya file javascript sert 3an tari2 API fik tousal wel API online 
+fik tjreb t3mol t3mol get 3an browser w 3mol right click => inspect=>network =>chouf mn wen 3am jib data mn API online
+
+
+
+hala2 r7 7et file html la 7alou 3a github:
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git init
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git status
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git add .
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git commit -m "first commit"
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git branch -M main
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git remote add origin https://github.com/ahmadabouamcha/web-.git
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>git push -u origin main
+3mol refresh la github 
+
+bas t3mol hk btrou7 settings=> page=> 7et main => w 3mol save => bytl3 link by3mol run la html page tab3iti 
+render.com : API ch8ali ,excel ch8ali mnou 3al github => 3al github 7tyton w n2alon 
+
+tyb iza badi 3adel bel API => bsir b3mol berja7 push 3al git repository=> b5ali render yrja3 yjib  file 
+
+ https://ahmadabouamcha.github.io/web-/( heda link mn github )=> sf7et html saret publishing mn github pages / API => render.com
+sar online aya 7ada fi y3mol access 3elh w 3adal w bebyan 3end kel we7d byft7ou t3dil
+
+C:\Users\IT Capital\Desktop\web\session 8\excel-crud\excel-crud\web html>cd ..( btrja3 file )
+
+rou7 la njareb iza 3delna chou bn3mol => rou7 3al server.js => zid hydi 
+app.get('/heartbeat', (req, res) => {
+  res.send('API is runniung')
+});
 
 -->
 
